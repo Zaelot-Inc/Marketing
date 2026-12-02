@@ -14,6 +14,7 @@ Sessions and speakers: [agenda](./email-insider-summit-deer-valley-2026-agenda.m
 - **Dates:** Sun Dec 6 to Wed Dec 9, 2026
 - **Venue:** Stein Eriksen Lodge Deer Valley, 7700 Stein Way, Park City, UT 84060, (435) 649-3700
 - **Getting there:** about 1 hour from SLC airport
+- **Ticket:** full 3-day pass. Includes breakfasts, lunches, breaks, cocktail receptions, and dinners. Hotel and activities are not included.
 - **Time zone:** all times MT
 - **Audience:** about 100 attendees, brand-side email/CRM/lifecycle marketers plus vendors
 - **Theme:** "Great CRM Isn't About Sending More; It's About Sending Smarter."
@@ -39,7 +40,13 @@ Sessions and speakers: [agenda](./email-insider-summit-deer-valley-2026-agenda.m
 
 ## 3. Open to-dos
 
-- [ ] **Afternoon activities:** select and pay in Attendee Hub by Fri 12/4. Limited, may sell out.
+- [ ] **Afternoon activities:** select and pay in Attendee Hub by Fri 12/4. Limited, may sell out. Final sale, paid extra. Options:
+  - Snowmobiling (Red Pine Canyon)
+  - Skiing (Deer Valley)
+  - Snowboarding (Park City Mountain)
+  - Scenic snowshoe tour
+  - Downtown Park City outing
+  - Snow tubing (Woodward Park)
 - [ ] **Book hotel.** Room is not included. No booking found yet.
 - [ ] **Guest passes** (paid at Registration Desk):
   - $98 for Sun opening cocktails
@@ -125,3 +132,4 @@ On 2026-12-01, Seth Oilman (MediaPost CMO) said MediaPost does not allow pre-eve
 ## 8. Changelog
 
 - 2026-12-02: README created (status, to-dos, contacts, ground rules).
+- 2026-12-02: Added afternoon activity options and pass inclusions.
