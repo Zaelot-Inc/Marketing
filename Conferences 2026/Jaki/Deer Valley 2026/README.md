@@ -56,6 +56,9 @@ Sessions and speakers: [agenda](./email-insider-summit-deer-valley-2026-agenda.m
 - [ ] **Follow up with Jakala** (Ray Saltini, Michele Pesce) on attending and account mapping. No reply yet.
 - [ ] **Budget approval:** check the "Fall Conference budget for Jaki" thread with Carolina Massiotti.
 - [ ] **Snowbird, Sat/Sun before the event:** with Tyler Saxe (Alterra).
+- [ ] Lock meeting times with Rakesh Patel
+- [ ] Confirm Deer Valley meeting names/times
+- [ ] Confirm Snowbird meeting names/times
 
 ---
 
@@ -71,7 +74,20 @@ On 2026-12-01, Seth Oilman (MediaPost CMO) said MediaPost does not allow pre-eve
 
 ---
 
-## 5. Key people
+## 5. Planned meetings
+
+| Person | Org | Relationship | Plan | Status |
+|---|---|---|---|---|
+| Rakesh Patel | Ski Butlers | Current Zaelot client; lives in Deer Valley | Meeting during the trip. Also Jaki's guest for event cocktails and dinner (guest pass paid at Registration Desk). | Confirmed |
+| Tyler Saxe | Alterra Mountain Company | Main Zaelot POC at Alterra (CDP client); also a summit attendee | Meeting and hanging out. Snowbird Sat/Sun before the summit, then on-site at the summit. | Confirmed |
+| Deer Valley contacts | Deer Valley Resort (Alterra) | TBD | Meetings in Deer Valley | Names TBD |
+| Snowbird contacts | Snowbird | TBD | Meetings at Snowbird | Names TBD |
+
+These are pre-existing relationships, not summit attendee outreach, so they are consistent with MediaPost's no-pre-event-contact rule.
+
+---
+
+## 6. Key people
 
 **MediaPost**
 
@@ -90,12 +106,12 @@ On 2026-12-01, Seth Oilman (MediaPost CMO) said MediaPost does not allow pre-eve
 | Name | Role |
 |---|---|
 | Jeffrey Galusha | VP RevOps and BD, Zaelot |
-| Tyler Saxe | Alterra Mountain Company. Zaelot CDP client. Deer Valley is an Alterra resort. |
-| Rakesh Patel | Ski Butlers. Jaki's guest for cocktails and dinner. |
+| Tyler Saxe | main Zaelot POC at Alterra (CDP client); summit attendee |
+| Rakesh Patel | current Zaelot client; lives in Deer Valley; Jaki's guest for cocktails/dinner |
 
 ---
 
-## 6. Targeting angle
+## 7. Targeting angle
 
 **Lead with:** data foundations, identity resolution, CDP implementation, deliverability as engineering, AI governance. Avoid a generic AI pitch.
 
@@ -119,7 +135,7 @@ On 2026-12-01, Seth Oilman (MediaPost CMO) said MediaPost does not allow pre-eve
 
 ---
 
-## 7. Post-event
+## 8. Post-event
 
 - [ ] After the event, create `Email_Insider_Summit_Deer_Valley_Event_ROI_2026-12.md` in `Conferences 2026/Jaki/`. Match the format of the other `*_Event_ROI_*` files.
 
@@ -129,7 +145,8 @@ On 2026-12-01, Seth Oilman (MediaPost CMO) said MediaPost does not allow pre-eve
 
 ---
 
-## 8. Changelog
+## 9. Changelog
 
 - 2026-12-02: README created (status, to-dos, contacts, ground rules).
 - 2026-12-02: Added afternoon activity options and pass inclusions.
+- 2026-12-02: Added planned meetings (Rakesh Patel, Tyler Saxe, Deer Valley and Snowbird contacts).
